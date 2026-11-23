@@ -14,7 +14,11 @@ class Navbar extends Component
 
     public function __construct(string $active = '')
     {
-        $this->services       = config('idcgames-ui.services', []);
+        $this->services = array_filter(
+            config('idcgames-ui.services', []),
+            static fn (string $key): bool => $key === $active || ! in_array($key, ['forum', 'gifts'], true),
+            ARRAY_FILTER_USE_KEY,
+        );
         $this->currentService = $active;
         $this->user           = Auth::user();
         $this->isLauncher     = static::detectLauncher();
