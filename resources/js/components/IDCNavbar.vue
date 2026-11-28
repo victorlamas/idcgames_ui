@@ -22,7 +22,7 @@
                 <div class="relative" ref="langRef">
                     <button @click="langOpen = !langOpen"
                         class="flex items-center gap-1.5 px-2 py-1.5 rounded-md text-sm text-idc-muted hover:text-white hover:bg-white/5 transition-colors">
-                        <span class="fi" :class="`fi-${currentFlag}`" style="font-size:1.1rem"></span>
+                        <IDCNavbarFlag :code="currentFlag" style="font-size:1.1rem" />
                         <span class="hidden sm:inline uppercase text-xs font-semibold">{{ locale }}</span>
                         <svg class="w-3 h-3 transition-transform" :class="{ 'rotate-180': langOpen }"
                             fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -37,7 +37,7 @@
                                 @click="langOpen = false"
                                 class="flex items-center gap-2.5 px-3 py-1.5 text-sm text-idc-muted hover:text-white hover:bg-white/5 transition-colors"
                                 :class="{ 'text-idc-accent font-semibold': l.code === locale }">
-                                <span class="fi" :class="`fi-${l.flag}`" style="font-size:1rem"></span>
+                                <IDCNavbarFlag :code="l.flag" style="font-size:1rem" />
                                 <span class="uppercase font-medium text-xs w-6">{{ l.code }}</span>
                                 <span class="text-xs opacity-60">{{ l.name }}</span>
                             </a>
@@ -140,6 +140,7 @@
 import { ref, computed, onMounted, onUnmounted } from 'vue'
 import { usePage } from '@inertiajs/vue3'
 import { useI18n } from 'vue-i18n'
+import IDCNavbarFlag from './IDCNavbarFlag.vue'
 
 const { t }  = useI18n()
 const page   = usePage()
