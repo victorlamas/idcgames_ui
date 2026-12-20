@@ -1,8 +1,7 @@
 {
     "name": "idcgames/ui",
     "description": "Shared UI package for IDCGames services — NavBar, Footer, Layout, Auth",
-    "type": "library",
-    "version": "1.0.8",
+    "type": "library",
     "license": "proprietary",
     "autoload": {
         "psr-4": {
