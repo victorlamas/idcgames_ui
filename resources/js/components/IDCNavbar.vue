@@ -241,7 +241,7 @@ const LANGS = [
     {code:'pt-BR',name:'Português (Brasil)', flag:'br'},
     {code:'ro',name:'Română',    flag:'ro'},{code:'ru',name:'Русский',    flag:'ru'},
     {code:'sk',name:'Slovenčina',flag:'sk'},{code:'sl',name:'Slovenščina',flag:'si'},{code:'sq',name:'Shqip',flag:'al'},{code:'sr',name:'Srpski',    flag:'rs'},{code:'sv',name:'Svenska',    flag:'se'},
-    {code:'th',name:'ไทย',      flag:'th'},{code:'tr',name:'Türkçe',     flag:'tr'},
+    {code:'sw',name:'Kiswahili',flag:'tz'},{code:'th',name:'ไทย',      flag:'th'},{code:'tr',name:'Türkçe',     flag:'tr'},
     {code:'uk',name:'Українська',flag:'ua'},{code:'vi',name:'Tiếng Việt',flag:'vn'},
     {code:'zh',name:'中文',      flag:'cn'},
     {code:'zh-TW',name:'繁體中文', flag:'tw'},
