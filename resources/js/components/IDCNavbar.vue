@@ -228,19 +228,19 @@ const langRef  = ref(null)
 
 const LANG_FLAGS = { cs:'cz', el:'gr', da:'dk', uk:'ua', bs:'ba', sr:'rs', vi:'vn', ja:'jp', ar:'sa', sv:'se', zh:'cn', ko:'kr', 'es-419':'mx', 'pt-BR':'br', 'zh-TW':'tw' }
 const LANGS = [
-    {code:'ar',name:'العربية',   flag:'sa'},{code:'bs',name:'Bosanski',   flag:'ba'},
+    {code:'ar',name:'العربية',   flag:'sa'},{code:'bg',name:'Български',flag:'bg'},{code:'bs',name:'Bosanski',   flag:'ba'},
     {code:'cs',name:'Čeština',   flag:'cz'},{code:'da',name:'Dansk',      flag:'dk'},
     {code:'de',name:'Deutsch',   flag:'de'},{code:'el',name:'Ελληνικά',  flag:'gr'},
     {code:'en',name:'English',   flag:'gb'},{code:'es',name:'Español',    flag:'es'},
     {code:'es-419',name:'Español (Latinoamérica)', flag:'mx'},
     {code:'fi',name:'Suomi',     flag:'fi'},{code:'fr',name:'Français',   flag:'fr'},
-    {code:'hr',name:'Hrvatski',  flag:'hr'},{code:'it',name:'Italiano',   flag:'it'},
+    {code:'hr',name:'Hrvatski',  flag:'hr'},{code:'hu',name:'Magyar',flag:'hu'},{code:'it',name:'Italiano',   flag:'it'},
     {code:'ja',name:'日本語',    flag:'jp'},{code:'ko',name:'한국어',     flag:'kr'},
     {code:'nl',name:'Nederlands',flag:'nl'},{code:'no',name:'Norsk',      flag:'no'},
     {code:'pl',name:'Polski',    flag:'pl'},{code:'pt',name:'Português',  flag:'pt'},
     {code:'pt-BR',name:'Português (Brasil)', flag:'br'},
     {code:'ro',name:'Română',    flag:'ro'},{code:'ru',name:'Русский',    flag:'ru'},
-    {code:'sr',name:'Srpski',    flag:'rs'},{code:'sv',name:'Svenska',    flag:'se'},
+    {code:'sk',name:'Slovenčina',flag:'sk'},{code:'sr',name:'Srpski',    flag:'rs'},{code:'sv',name:'Svenska',    flag:'se'},
     {code:'th',name:'ไทย',      flag:'th'},{code:'tr',name:'Türkçe',     flag:'tr'},
     {code:'uk',name:'Українська',flag:'ua'},{code:'vi',name:'Tiếng Việt',flag:'vn'},
     {code:'zh',name:'中文',      flag:'cn'},
