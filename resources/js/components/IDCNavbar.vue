@@ -31,14 +31,14 @@
                     </button>
                     <Transition name="dropdown">
                         <div v-if="langOpen"
-                            class="absolute right-0 mt-1 w-64 bg-idc-surface border border-idc-border rounded-lg shadow-xl py-1 z-50 max-h-80 overflow-y-auto">
+                            class="absolute right-0 mt-1 w-72 bg-idc-surface border border-idc-border rounded-lg shadow-xl py-1 z-50 max-h-80 overflow-y-auto">
                             <a v-for="l in LANGS" :key="l.code"
                                 :href="switchLangUrl(l.code)"
                                 @click="langOpen = false"
                                 class="flex items-center gap-2.5 px-3 py-1.5 text-sm text-idc-muted hover:text-white hover:bg-white/5 transition-colors"
                                 :class="{ 'text-idc-accent font-semibold': l.code === locale }">
                                 <span class="fi" :class="`fi-${l.flag}`" style="font-size:1rem"></span>
-                                <span class="uppercase font-medium text-xs w-16 shrink-0 whitespace-nowrap">{{ l.code }}</span>
+                                <span class="uppercase font-medium text-xs shrink-0 whitespace-nowrap">{{ l.code }}</span>
                                 <span class="text-xs opacity-60">{{ l.name }}</span>
                             </a>
                         </div>
