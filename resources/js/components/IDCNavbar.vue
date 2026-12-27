@@ -226,7 +226,6 @@ async function doLogout() {
 const langOpen = ref(false)
 const langRef  = ref(null)
 
-const LANG_FLAGS = { cs:'cz', el:'gr', da:'dk', uk:'ua', bs:'ba', sr:'rs', vi:'vn', ja:'jp', ar:'sa', sv:'se', zh:'cn', ko:'kr', 'es-419':'mx', 'en-US':'us', 'pt-BR':'br', 'zh-TW':'tw' }
 const LANGS = [
     {code:'ar',name:'العربية',   flag:'sa'},{code:'bg',name:'Български',flag:'bg'},{code:'bs',name:'Bosanski',   flag:'ba'},
     {code:'cs',name:'Čeština',   flag:'cz'},{code:'da',name:'Dansk',      flag:'dk'},
@@ -234,19 +233,19 @@ const LANGS = [
     {code:'en',name:'English',   flag:'gb'},{code:'en-US',name:'English (United States)', flag:'us'},{code:'es',name:'Español',    flag:'es'},
     {code:'es-419',name:'Español (Latinoamérica)', flag:'mx'},
     {code:'et',name:'Eesti',flag:'ee'},{code:'fi',name:'Suomi',     flag:'fi'},{code:'fr',name:'Français',   flag:'fr'},
-    {code:'hr',name:'Hrvatski',  flag:'hr'},{code:'hu',name:'Magyar',flag:'hu'},{code:'id',name:'Bahasa Indonesia',flag:'id'},{code:'is',name:'Íslenska',flag:'is'},{code:'it',name:'Italiano',   flag:'it'},
+    {code:'hi',name:'हिन्दी',flag:'in'},{code:'hr',name:'Hrvatski',  flag:'hr'},{code:'hu',name:'Magyar',flag:'hu'},{code:'id',name:'Bahasa Indonesia',flag:'id'},{code:'is',name:'Íslenska',flag:'is'},{code:'it',name:'Italiano',   flag:'it'},
     {code:'ja',name:'日本語',    flag:'jp'},{code:'ko',name:'한국어',     flag:'kr'},
     {code:'lt',name:'Lietuvių',flag:'lt'},{code:'lv',name:'Latviešu',flag:'lv'},{code:'mk',name:'Македонски',flag:'mk'},{code:'nl',name:'Nederlands',flag:'nl'},{code:'no',name:'Norsk',      flag:'no'},
     {code:'pl',name:'Polski',    flag:'pl'},{code:'pt',name:'Português',  flag:'pt'},
     {code:'pt-BR',name:'Português (Brasil)', flag:'br'},
     {code:'ro',name:'Română',    flag:'ro'},{code:'ru',name:'Русский',    flag:'ru'},
     {code:'sk',name:'Slovenčina',flag:'sk'},{code:'sl',name:'Slovenščina',flag:'si'},{code:'sq',name:'Shqip',flag:'al'},{code:'sr',name:'Srpski',    flag:'rs'},{code:'sv',name:'Svenska',    flag:'se'},
-    {code:'sw',name:'Kiswahili',flag:'tz'},{code:'th',name:'ไทย',      flag:'th'},{code:'tr',name:'Türkçe',     flag:'tr'},
+    {code:'sw',name:'Kiswahili',flag:'tz'},{code:'th',name:'ไทย',      flag:'th'},{code:'tl',name:'Filipino',flag:'ph'},{code:'tr',name:'Türkçe',     flag:'tr'},
     {code:'uk',name:'Українська',flag:'ua'},{code:'vi',name:'Tiếng Việt',flag:'vn'},
     {code:'zh',name:'中文',      flag:'cn'},
     {code:'zh-TW',name:'繁體中文', flag:'tw'},
 ]
-const currentFlag = computed(() => LANG_FLAGS[locale.value] ?? locale.value)
+const currentFlag = computed(() => LANGS.find(l => l.code === locale.value)?.flag ?? 'gb')
 function switchLangUrl(newLang) {
     // Matches a leading locale segment such as /es, /pt-BR or /es-419 (the old \b regex
     // cut "es-419" at "es" and left "-419" behind).
