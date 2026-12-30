@@ -46,6 +46,11 @@
                             IDCGames.com
                         </a>
                     </li>
+                    <li>
+                        <a href="https://idcgames.com/{{ app()->getLocale() }}/extra/game-jam" class="text-sm text-idc-muted hover:text-white transition-colors">
+                            {{ __('IDC Launchpad Jam') }}
+                        </a>
+                    </li>
                 </ul>
             </div>
 

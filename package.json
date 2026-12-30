@@ -1,6 +1,6 @@
 {
     "name": "@idcgames/ui",
-    "version": "1.0.22",
+    "version": "1.0.23",
     "description": "Shared Vue components for IDCGames Extra projects",
     "type": "module",
     "exports": {
